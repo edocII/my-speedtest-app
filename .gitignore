@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.venv/
+env/
+
+# Binaries
+cloudflare-speed-cli.exe
+cloudflare-speed-cli
+
+# OS specific
+.DS_Store
+Thumbs.db

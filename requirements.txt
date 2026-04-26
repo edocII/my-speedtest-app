@@ -1,0 +1,2 @@
+# No external Python dependencies required for the script.
+# Requires the external binary: cloudflare-speed-cli
